@@ -1,0 +1,217 @@
+intent,language,text
+greeting,bg,Здравей
+greeting,bg,Здравей приятелю
+greeting,bg,Здрасти
+greeting,bg,Здрасти приятел
+greeting,bg,Привет
+greeting,bg,Привет на теб
+greeting,bg,Добър ден
+greeting,bg,Добро утро
+greeting,bg,Добър вечер
+greeting,bg,Здравейте
+greeting,bg,Здравейте всички
+greeting,bg,Хей бот здравей
+greeting,en,Hello
+greeting,en,Hello there
+greeting,en,Hi
+greeting,en,Hi friend
+greeting,en,Hey there
+greeting,en,Hey bot
+greeting,en,Good morning
+greeting,en,Good afternoon
+greeting,en,Good evening
+greeting,en,Greetings
+greeting,en,Greetings friend
+greeting,en,Hey hello
+how_are_you,bg,Как си
+how_are_you,bg,Как си днес
+how_are_you,bg,Как се чувстваш
+how_are_you,bg,Добре ли си
+how_are_you,bg,Как върви
+how_are_you,bg,Как вървят нещата
+how_are_you,bg,Всичко наред ли е
+how_are_you,bg,Какво правиш
+how_are_you,bg,Какво ново при теб
+how_are_you,bg,Как минава денят ти
+how_are_you,bg,Как я караш
+how_are_you,bg,Настроението как е
+how_are_you,en,How are you
+how_are_you,en,How are you today
+how_are_you,en,How are you doing
+how_are_you,en,How do you feel
+how_are_you,en,Are you doing okay
+how_are_you,en,How is it going
+how_are_you,en,How are things going
+how_are_you,en,Everything okay with you
+how_are_you,en,What are you up to
+how_are_you,en,What is new with you
+how_are_you,en,How is your day going
+how_are_you,en,Feeling good today
+bot_identity,bg,Кой си ти
+bot_identity,bg,Кой си всъщност
+bot_identity,bg,Как се казваш
+bot_identity,bg,Какво е името ти
+bot_identity,bg,Какво си ти
+bot_identity,bg,Ти бот ли си
+bot_identity,bg,Ти робот ли си
+bot_identity,bg,Какво можеш да правиш
+bot_identity,bg,С какво можеш да помогнеш
+bot_identity,bg,Разкажи ми за себе си
+bot_identity,bg,Как работиш ти
+bot_identity,bg,За какво си създаден
+bot_identity,en,Who are you
+bot_identity,en,Who are you really
+bot_identity,en,What is your name
+bot_identity,en,Do you have a name
+bot_identity,en,What are you
+bot_identity,en,Are you a bot
+bot_identity,en,Are you a robot
+bot_identity,en,What can you do
+bot_identity,en,How can you help me
+bot_identity,en,Tell me about yourself
+bot_identity,en,How do you work
+bot_identity,en,What were you built for
+time_date,bg,Колко е часът
+time_date,bg,Колко е часа сега
+time_date,bg,Кажи ми часа
+time_date,bg,Знаеш ли колко е часът
+time_date,bg,Коя дата сме днес
+time_date,bg,Днешната дата каква е
+time_date,bg,Какъв ден е днес
+time_date,bg,Кой ден от седмицата е
+time_date,bg,Коя година сме сега
+time_date,bg,Текущ час и дата
+time_date,bg,Покажи ми часа
+time_date,bg,Покажи ми датата
+time_date,en,What time is it
+time_date,en,Tell me the time
+time_date,en,Current time please
+time_date,en,Do you know the time
+time_date,en,What is today's date
+time_date,en,What is the date today
+time_date,en,What day is it today
+time_date,en,What day of the week is it
+time_date,en,What year is it now
+time_date,en,Show me the time
+time_date,en,Show me today's date
+time_date,en,Check current time and date
+joke,bg,Разкажи ми виц
+joke,bg,Разкажи един виц
+joke,bg,Искам да чуя виц
+joke,bg,Развесели ме с виц
+joke,bg,Кажи ми нещо смешно
+joke,bg,Разкажи нещо смешно
+joke,bg,Знаеш ли смешна шега
+joke,bg,Кажи една шега
+joke,bg,Пошегувай се с мен
+joke,bg,Разсмей ме
+joke,bg,Накарай ме да се смея
+joke,bg,Дай ми хубав виц
+joke,en,Tell me a joke
+joke,en,Give me a joke
+joke,en,I want to hear a joke
+joke,en,Cheer me up with a joke
+joke,en,Say something funny
+joke,en,Tell me something funny
+joke,en,Do you know a funny joke
+joke,en,Make me laugh
+joke,en,Tell a funny story
+joke,en,Crack a joke please
+joke,en,Got any jokes
+joke,en,Tell another joke
+fun_fact,bg,Кажи ми интересен факт
+fun_fact,bg,Сподели интересен факт
+fun_fact,bg,Кажи ми любопитен факт
+fun_fact,bg,Знаеш ли нещо любопитно
+fun_fact,bg,Дай ми случаен факт
+fun_fact,bg,Научи ме на нещо ново
+fun_fact,bg,Изненадай ме с факт
+fun_fact,bg,Нещо интересно за света
+fun_fact,bg,Разкажи ми интересен факт
+fun_fact,bg,Любопитна информация за света
+fun_fact,bg,Знаеш ли интересен факт
+fun_fact,bg,Дай някакъв факт
+fun_fact,en,Tell me a fun fact
+fun_fact,en,Share a fun fact
+fun_fact,en,Tell me an interesting fact
+fun_fact,en,Share an interesting fact
+fun_fact,en,Share a cool fact
+fun_fact,en,Do you know something interesting
+fun_fact,en,Give me a random fact
+fun_fact,en,Teach me something new
+fun_fact,en,Surprise me with a fact
+fun_fact,en,Random trivia please
+fun_fact,en,Tell me some trivia
+fun_fact,en,Give me an interesting fact
+advice,bg,Дай ми съвет
+advice,bg,Дай ми полезен съвет
+advice,bg,Имам нужда от съвет
+advice,bg,Как да уча по-ефективно
+advice,bg,Как да уча по-добре
+advice,bg,Как да се концентрирам по-лесно
+advice,bg,Помогни ми с концентрацията
+advice,bg,Помогни ми с мотивацията
+advice,bg,Как да си организирам времето
+advice,bg,Съвет за продуктивност
+advice,bg,Съвет за учене
+advice,bg,Как да бъда по-продуктивен
+advice,en,Give me some advice
+advice,en,Give me a useful tip
+advice,en,I need some advice
+advice,en,I need a study tip
+advice,en,How can I study better
+advice,en,How do I study effectively
+advice,en,How do I focus better
+advice,en,Help me focus
+advice,en,Help me stay motivated
+advice,en,How to manage my time
+advice,en,Productivity advice please
+advice,en,Any tips for studying
+thanks,bg,Благодаря ти
+thanks,bg,Благодаря много
+thanks,bg,Благодаря за помощта
+thanks,bg,Мерси
+thanks,bg,Мерси много
+thanks,bg,Супер си благодаря
+thanks,bg,Много ми помогна
+thanks,bg,Оценявам помощта ти
+thanks,bg,Благодарско
+thanks,bg,Страхотен отговор
+thanks,bg,Страхотна помощ
+thanks,bg,Много съм благодарен
+thanks,en,Thank you
+thanks,en,Thank you very much
+thanks,en,Thanks a lot
+thanks,en,Thanks for the help
+thanks,en,Thanks
+thanks,en,Many thanks
+thanks,en,You are awesome thanks
+thanks,en,That helped a lot
+thanks,en,I appreciate your help
+thanks,en,Great answer thank you
+thanks,en,Really appreciate it
+thanks,en,So helpful thanks
+goodbye,bg,Довиждане
+goodbye,bg,Довиждане засега
+goodbye,bg,Чао
+goodbye,bg,Чао до скоро
+goodbye,bg,Хайде чао
+goodbye,bg,Лека вечер
+goodbye,bg,Приятен ден чао
+goodbye,bg,До скоро виждане
+goodbye,bg,Ще се видим по-късно
+goodbye,bg,Излизам вече чао
+goodbye,bg,Приключи разговора
+goodbye,bg,Сбогом засега
+goodbye,en,Goodbye
+goodbye,en,Goodbye for now
+goodbye,en,Bye
+goodbye,en,Bye bye
+goodbye,en,See you later
+goodbye,en,Catch you later
+goodbye,en,Talk to you soon
+goodbye,en,Have a nice day bye
+goodbye,en,I am leaving now
+goodbye,en,Time to go bye
+goodbye,en,End the chat
+goodbye,en,Farewell for now
